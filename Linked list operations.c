@@ -52,7 +52,7 @@ void insertp(){
         insertb();
         return;
     }
-    if (pos < 1 && head == NULL) {
+    if (pos < 1 || head == NULL) {
         printf("Invalid position!!");
         return;
     }
